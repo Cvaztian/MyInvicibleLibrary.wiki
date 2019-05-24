@@ -8,6 +8,7 @@
 7. Yo como cliente quiero poder eliminar datos junto con la imagen asociada por si lo deseo.
 8. Yo como cliente quiero poder modificar los datos de una imagen para enmendar si hago un error al asignarlos.
 9. Yo como cliente quiero tener la posibilidad de deshacer cambios que haya hecho por si me arrepiento.
+10. Yo como cliente quiero poder interactuar con una interfaz de usuario para hacer mis transacciones con la base de datos más amigablemente
 
 
 # Features
@@ -22,3 +23,6 @@
 
 ## Versionamiento 
 9
+
+## GUI
+10
