@@ -9,3 +9,9 @@ Martes 28 de mayo:
 * Kevin: No trabajó (Extraclase)
 * Cvaz: No trabajó.
 * Malavassi: inclusión de los archivos necesarios para iniciar el trabajo con archivos .bmp
+
+Miércoles 29 de mayo:
+* Nadie trabajó
+
+Jueves 30 de mayo: 
+* Nadie trabajó
