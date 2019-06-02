@@ -17,7 +17,7 @@
 * Repo: https://github.com/nlohmann/json.git
 * Ejemplo: A continuación un ejemplo de serialización y deserialización:
 
-`
+
 #include <nlohmann/json>
 nlohmann::json j;
     struct Product // Clase que se va a convertir a json y viceversa
@@ -44,4 +44,4 @@ nlohmann::json j;
     Product nproduct = Product();  // Creo un contenedor donde voy a poner los datos que tiene el json
     nproduct.name = j["name"];  // Y voy, atributo por atributo, llenandolo.
     cout << product.name;
-`
+
