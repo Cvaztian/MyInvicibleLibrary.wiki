@@ -19,22 +19,39 @@
 
 
 #include <nlohmann/json>
+
 nlohmann::json j;
+
     struct Product // Clase que se va a convertir a json y viceversa
+
     {
+
         std::string name;
+
         int price;
+
         std::vector<std::string> sizes;
+
     };
+
     Product product= Product();  // Creando el objeto a convertir
+
     // Populando el objeto
+
     product.name = "hola";
+
     product.price = 12;
+
     product.sizes = std::vector<std::string>();
+
     product.sizes.push_back("Ala");
+
     product.sizes.push_back("bala");
+
     // Aqui se popula el json, recordar que al no ser un lenguaje reflexivo hay que hacerlo a pata practicamente
+
     j = {
+
         { "name", product.name },   // explicit relationship between "name" and "name"
         { "price", product.price }, // explicit relationship between "price" and "price"
         { "sizes", product.sizes }  // explicit relationship between "sizes" and "sizes"
