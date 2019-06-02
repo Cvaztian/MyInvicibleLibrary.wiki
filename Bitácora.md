@@ -15,3 +15,9 @@ Miércoles 29 de mayo:
 
 Jueves 30 de mayo: 
 * Nadie trabajó
+
+Viernes 31 de mayo: 
+* Nadie trabajó
+
+Sábado 01 de junio:
+* Nadie trabajó
