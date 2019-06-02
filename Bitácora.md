@@ -20,4 +20,8 @@ Viernes 31 de mayo:
 * Nadie trabajó
 
 Sábado 01 de junio:
-* Nadie trabajó
+* Kevin: 
+* * Completados los métodos del REST API: Get, Put, Post, Delete
+* * Implementada su funcionalidad para enviar y recibir mensajes string
+* Malavassi: No trabajó
+* Cvaz: No trabajó
