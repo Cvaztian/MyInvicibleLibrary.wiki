@@ -1,4 +1,4 @@
-#Breve descripcion
+# Breve descripcion
 MyInvincibleLibrary es un proyecto para el curso de Algoritmos y Estructuras de Datos II. El programa es una aplicacion para el almacenamiento de galerias de imagenes en bases de datos no relacionales o NoSQL. El trabajo se compone de un sistema de 4 modulos: ServerLibrary, RAID Library, Metadata DB y MyIde.
 
 ## ServerLibrary
